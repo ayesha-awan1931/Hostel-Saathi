@@ -1,0 +1,642 @@
+phrase,label
+food is very good,1
+khana bohat acha hai,1
+mess food is tasty,1
+khana ghar jaisa hai,1
+meals are fresh,1
+nashta acha milta hai,1
+food quality is excellent,1
+khana mazay ka hota hai,1
+food is very bad,0
+khana bilkul acha nahi,0
+mess food is tasteless,0
+khana bohat kharab hai,0
+meals are stale,0
+nashta late aur thanda milta hai,0
+food quality is poor,0
+khana kha kar bimar ho gaye,0
+rooms are clean,1
+safai bohat achi hai,1
+washrooms are neat,1
+kamray saaf hotay hain,1
+cleaning is done daily,1
+hostel saaf suthra hai,1
+very hygienic place,1
+washroom saaf milta hai,1
+rooms are dirty,0
+safai bilkul nahi hoti,0
+washrooms are filthy,0
+kamray gandy hotay hain,0
+no cleaning for weeks,0
+hostel mein gandagi hai,0
+very unhygienic place,0
+washroom bohat ganda hai,0
+environment is peaceful,1
+mahol pur sukoon hai,1
+quiet for study,1
+parhai ke liye khamoshi hai,1
+no noise at night,1
+raat ko sukoon hota hai,1
+too much noise,0
+bohat shor hota hai,0
+cannot study due to noise,0
+shor ki wajah se parhai nahi hoti,0
+very loud at night,0
+raat ko bohat hungama hota hai,0
+security is strong,1
+security bohat achi hai,1
+guard is always present,1
+larkiyon ke liye mehfooz hai,1
+i feel safe here,1
+yahan koi dar nahi lagta,1
+security is weak,0
+security ka koi intezam nahi,0
+guard is never there,0
+yeh jagah mehfooz nahi,0
+i feel unsafe here,0
+saman chori ho jata hai,0
+owner is cooperative,1
+warden bohat achi hain,1
+staff is helpful,1
+malik har masla hal karta hai,1
+wifi and water never stop,1
+bijli pani ka koi masla nahi,1
+owner is rude,0
+warden ka rawaiya bura hai,0
+staff never helps,0
+malik advance wapas nahi karta,0
+wifi and water always stop,0
+bijli pani ka bohat masla hai,0
+food is achi,1
+food achi hai,1
+food is helpful,1
+food helpful hai,1
+food very good hai,1
+food is nice,1
+food nice hai,1
+food is saaf,1
+food saaf hai,1
+food is theek,1
+food theek hai,1
+food is not excellent,0
+food excellent nahi hai,0
+food is not very good,0
+food very good nahi hai,0
+food is not behtareen,0
+food behtareen nahi hai,0
+food is kharab,0
+food kharab hai,0
+food is gandi,0
+food gandi hai,0
+food very bad hai,0
+food is bad,0
+food bad hai,0
+food is poor,0
+food poor hai,0
+food is bura,0
+food bura hai,0
+food is not very bad,1
+food very bad nahi hai,1
+food is not gandi,1
+food gandi nahi hai,1
+food is not bad,1
+food bad nahi hai,1
+khana is zabardast,1
+khana zabardast hai,1
+khana is good,1
+khana good hai,1
+khana is theek,1
+khana theek hai,1
+khana is acha,1
+khana acha hai,1
+khana is saaf,1
+khana saaf hai,1
+khana is nice,1
+khana nice hai,1
+khana is not acha,0
+khana acha nahi hai,0
+khana is not bohat acha,0
+khana bohat acha nahi hai,0
+khana is not helpful,0
+khana helpful nahi hai,0
+khana is bohat bura,0
+khana bohat bura hai,0
+khana is very bad,0
+khana very bad hai,0
+khana is rude,0
+khana rude hai,0
+khana is bura,0
+khana bura hai,0
+khana is ganda,0
+khana ganda hai,0
+khana is gandi,0
+khana gandi hai,0
+khana is not dirty,1
+khana dirty nahi hai,1
+khana is not bad,1
+khana bad nahi hai,1
+khana is not terrible,1
+khana terrible nahi hai,1
+room is bohat acha,1
+room bohat acha hai,1
+room is theek,1
+room theek hai,1
+room is good,1
+room good hai,1
+room is nice,1
+room nice hai,1
+room is saaf,1
+room saaf hai,1
+room is clean,1
+room clean hai,1
+room is not saaf,0
+room saaf nahi hai,0
+room is not bohat acha,0
+room bohat acha nahi hai,0
+room is not clean,0
+room clean nahi hai,0
+room is very bad,0
+room very bad hai,0
+room is poor,0
+room poor hai,0
+room is terrible,0
+room terrible hai,0
+room is dirty,0
+room dirty hai,0
+room is gandi,0
+room gandi hai,0
+room is ghatiya,0
+room ghatiya hai,0
+room is not ganda,1
+room ganda nahi hai,1
+room is not gandi,1
+room gandi nahi hai,1
+room is not bura,1
+room bura nahi hai,1
+kamra is bohat acha,1
+kamra bohat acha hai,1
+kamra is saaf,1
+kamra saaf hai,1
+kamra is good,1
+kamra good hai,1
+kamra is excellent,1
+kamra excellent hai,1
+kamra is helpful,1
+kamra helpful hai,1
+kamra is achi,1
+kamra achi hai,1
+kamra is not clean,0
+kamra clean nahi hai,0
+kamra is not good,0
+kamra good nahi hai,0
+kamra is not nice,0
+kamra nice nahi hai,0
+kamra is bad,0
+kamra bad hai,0
+kamra is bekaar,0
+kamra bekaar hai,0
+kamra is ganda,0
+kamra ganda hai,0
+kamra is poor,0
+kamra poor hai,0
+kamra is gandi,0
+kamra gandi hai,0
+kamra is ghatiya,0
+kamra ghatiya hai,0
+kamra is not dirty,1
+kamra dirty nahi hai,1
+kamra is not bad,1
+kamra bad nahi hai,1
+kamra is not gandi,1
+kamra gandi nahi hai,1
+washroom is bohat acha,1
+washroom bohat acha hai,1
+washroom is behtareen,1
+washroom behtareen hai,1
+washroom is excellent,1
+washroom excellent hai,1
+washroom is theek,1
+washroom theek hai,1
+washroom is zabardast,1
+washroom zabardast hai,1
+washroom is good,1
+washroom good hai,1
+washroom is not good,0
+washroom good nahi hai,0
+washroom is not theek,0
+washroom theek nahi hai,0
+washroom is not very good,0
+washroom very good nahi hai,0
+washroom is very bad,0
+washroom very bad hai,0
+washroom is ghatiya,0
+washroom ghatiya hai,0
+washroom is bad,0
+washroom bad hai,0
+washroom is gandi,0
+washroom gandi hai,0
+washroom is bura,0
+washroom bura hai,0
+washroom is poor,0
+washroom poor hai,0
+washroom is not bad,1
+washroom bad nahi hai,1
+washroom is not gandi,1
+washroom gandi nahi hai,1
+washroom is not rude,1
+washroom rude nahi hai,1
+security is theek,1
+security theek hai,1
+security is bohat acha,1
+security bohat acha hai,1
+security is nice,1
+security nice hai,1
+security is saaf,1
+security saaf hai,1
+security is acha,1
+security acha hai,1
+security is good,1
+security good hai,1
+security is not nice,0
+security nice nahi hai,0
+security is not behtareen,0
+security behtareen nahi hai,0
+security is not zabardast,0
+security zabardast nahi hai,0
+security is rude,0
+security rude hai,0
+security is kharab,0
+security kharab hai,0
+security is ganda,0
+security ganda hai,0
+security is bekaar,0
+security bekaar hai,0
+security is bura,0
+security bura hai,0
+security is bohat bura,0
+security bohat bura hai,0
+security is not ghatiya,1
+security ghatiya nahi hai,1
+security is not poor,1
+security poor nahi hai,1
+security is not bura,1
+security bura nahi hai,1
+staff is clean,1
+staff clean hai,1
+staff is excellent,1
+staff excellent hai,1
+staff is achi,1
+staff achi hai,1
+staff is good,1
+staff good hai,1
+staff is zabardast,1
+staff zabardast hai,1
+staff is behtareen,1
+staff behtareen hai,1
+staff is not theek,0
+staff theek nahi hai,0
+staff is not excellent,0
+staff excellent nahi hai,0
+staff is not bohat acha,0
+staff bohat acha nahi hai,0
+staff is dirty,0
+staff dirty hai,0
+staff is very bad,0
+staff very bad hai,0
+staff is bura,0
+staff bura hai,0
+staff is terrible,0
+staff terrible hai,0
+staff is kharab,0
+staff kharab hai,0
+staff is ganda,0
+staff ganda hai,0
+staff is not kharab,1
+staff kharab nahi hai,1
+staff is not very bad,1
+staff very bad nahi hai,1
+staff is not rude,1
+staff rude nahi hai,1
+warden is very good,1
+warden very good hai,1
+warden is nice,1
+warden nice hai,1
+warden is acha,1
+warden acha hai,1
+warden is bohat acha,1
+warden bohat acha hai,1
+warden is helpful,1
+warden helpful hai,1
+warden is achi,1
+warden achi hai,1
+warden is not acha,0
+warden acha nahi hai,0
+warden is not good,0
+warden good nahi hai,0
+warden is not helpful,0
+warden helpful nahi hai,0
+warden is kharab,0
+warden kharab hai,0
+warden is ganda,0
+warden ganda hai,0
+warden is bekaar,0
+warden bekaar hai,0
+warden is ghatiya,0
+warden ghatiya hai,0
+warden is gandi,0
+warden gandi hai,0
+warden is bad,0
+warden bad hai,0
+warden is not dirty,1
+warden dirty nahi hai,1
+warden is not ghatiya,1
+warden ghatiya nahi hai,1
+warden is not kharab,1
+warden kharab nahi hai,1
+owner is good,1
+owner good hai,1
+owner is excellent,1
+owner excellent hai,1
+owner is bohat acha,1
+owner bohat acha hai,1
+owner is nice,1
+owner nice hai,1
+owner is behtareen,1
+owner behtareen hai,1
+owner is saaf,1
+owner saaf hai,1
+owner is not very good,0
+owner very good nahi hai,0
+owner is not good,0
+owner good nahi hai,0
+owner is not achi,0
+owner achi nahi hai,0
+owner rude hai,0
+owner is kharab,0
+owner kharab hai,0
+owner is bekaar,0
+owner bekaar hai,0
+owner is very bad,0
+owner very bad hai,0
+owner is gandi,0
+owner gandi hai,0
+owner is bura,0
+owner bura hai,0
+owner is not gandi,1
+owner gandi nahi hai,1
+owner is not rude,1
+owner rude nahi hai,1
+owner is not very bad,1
+owner very bad nahi hai,1
+wifi is zabardast,1
+wifi zabardast hai,1
+wifi is nice,1
+wifi nice hai,1
+wifi is achi,1
+wifi achi hai,1
+wifi is saaf,1
+wifi saaf hai,1
+wifi is clean,1
+wifi clean hai,1
+wifi is good,1
+wifi good hai,1
+wifi is not zabardast,0
+wifi zabardast nahi hai,0
+wifi is not achi,0
+wifi achi nahi hai,0
+wifi is not very good,0
+wifi very good nahi hai,0
+wifi is rude,0
+wifi rude hai,0
+wifi is kharab,0
+wifi kharab hai,0
+wifi is ganda,0
+wifi ganda hai,0
+wifi is bura,0
+wifi bura hai,0
+wifi is ghatiya,0
+wifi ghatiya hai,0
+wifi is poor,0
+wifi poor hai,0
+wifi is not bohat bura,1
+wifi bohat bura nahi hai,1
+wifi is not terrible,1
+wifi terrible nahi hai,1
+wifi is not kharab,1
+wifi kharab nahi hai,1
+mahol is excellent,1
+mahol excellent hai,1
+mahol is acha,1
+mahol acha hai,1
+mahol is nice,1
+mahol nice hai,1
+mahol is very good,1
+mahol very good hai,1
+mahol is saaf,1
+mahol saaf hai,1
+mahol is theek,1
+mahol theek hai,1
+mahol is not zabardast,0
+mahol zabardast nahi hai,0
+mahol is not saaf,0
+mahol saaf nahi hai,0
+mahol is not nice,0
+mahol nice nahi hai,0
+mahol is ghatiya,0
+mahol ghatiya hai,0
+mahol is very bad,0
+mahol very bad hai,0
+mahol is dirty,0
+mahol dirty hai,0
+mahol is bohat bura,0
+mahol bohat bura hai,0
+mahol is terrible,0
+mahol terrible hai,0
+mahol is poor,0
+mahol poor hai,0
+mahol is not bekaar,1
+mahol bekaar nahi hai,1
+mahol is not gandi,1
+mahol gandi nahi hai,1
+mahol is not kharab,1
+mahol kharab nahi hai,1
+safai is nice,1
+safai nice hai,1
+safai is good,1
+safai good hai,1
+safai is zabardast,1
+safai zabardast hai,1
+safai is acha,1
+safai acha hai,1
+safai is helpful,1
+safai helpful hai,1
+safai is saaf,1
+safai saaf hai,1
+safai is not zabardast,0
+safai zabardast nahi hai,0
+safai is not saaf,0
+safai saaf nahi hai,0
+safai is not bohat acha,0
+safai bohat acha nahi hai,0
+safai is poor,0
+safai poor hai,0
+safai is ganda,0
+safai ganda hai,0
+safai is dirty,0
+safai dirty hai,0
+safai is bohat bura,0
+safai bohat bura hai,0
+safai is rude,0
+safai rude hai,0
+safai is bura,0
+safai bura hai,0
+safai is not ghatiya,1
+safai ghatiya nahi hai,1
+safai is not rude,1
+safai rude nahi hai,1
+safai is not dirty,1
+safai dirty nahi hai,1
+hostel is excellent,1
+hostel excellent hai,1
+hostel is achi,1
+hostel achi hai,1
+hostel is helpful,1
+hostel helpful hai,1
+hostel is bohat acha,1
+hostel bohat acha hai,1
+hostel is zabardast,1
+hostel zabardast hai,1
+hostel is very good,1
+hostel very good hai,1
+hostel is not bohat acha,0
+hostel bohat acha nahi hai,0
+hostel is not nice,0
+hostel nice nahi hai,0
+hostel is not achi,0
+hostel achi nahi hai,0
+hostel is gandi,0
+hostel gandi hai,0
+hostel is terrible,0
+hostel terrible hai,0
+hostel is bekaar,0
+hostel bekaar hai,0
+hostel is bohat bura,0
+hostel bohat bura hai,0
+hostel is bura,0
+hostel bura hai,0
+hostel is dirty,0
+hostel dirty hai,0
+hostel is not terrible,1
+hostel terrible nahi hai,1
+hostel is not bekaar,1
+hostel bekaar nahi hai,1
+hostel is not dirty,1
+hostel dirty nahi hai,1
+water is very good,1
+water very good hai,1
+water is achi,1
+water achi hai,1
+water is good,1
+water good hai,1
+water is theek,1
+water theek hai,1
+water is clean,1
+water clean hai,1
+water is helpful,1
+water helpful hai,1
+water is not clean,0
+water clean nahi hai,0
+water is not theek,0
+water theek nahi hai,0
+water is not zabardast,0
+water zabardast nahi hai,0
+water is terrible,0
+water terrible hai,0
+water is very bad,0
+water very bad hai,0
+water is bura,0
+water bura hai,0
+water is bad,0
+water bad hai,0
+water is poor,0
+water poor hai,0
+water is kharab,0
+water kharab hai,0
+water is not kharab,1
+water kharab nahi hai,1
+water is not very bad,1
+water very bad nahi hai,1
+water is not bad,1
+water bad nahi hai,1
+service is behtareen,1
+service behtareen hai,1
+service is helpful,1
+service helpful hai,1
+service is saaf,1
+service saaf hai,1
+service is bohat acha,1
+service bohat acha hai,1
+service is very good,1
+service very good hai,1
+service is excellent,1
+service excellent hai,1
+service is not zabardast,0
+service zabardast nahi hai,0
+service is not achi,0
+service achi nahi hai,0
+service is not behtareen,0
+service behtareen nahi hai,0
+service is very bad,0
+service very bad hai,0
+service is dirty,0
+service dirty hai,0
+service is rude,0
+service rude hai,0
+service is bura,0
+service bura hai,0
+service is bekaar,0
+service bekaar hai,0
+service is gandi,0
+service gandi hai,0
+service is not terrible,1
+service terrible nahi hai,1
+service is not gandi,1
+service gandi nahi hai,1
+service is not dirty,1
+service dirty nahi hai,1
+management is zabardast,1
+management zabardast hai,1
+management is clean,1
+management clean hai,1
+management is theek,1
+management theek hai,1
+management is saaf,1
+management saaf hai,1
+management is behtareen,1
+management behtareen hai,1
+management is acha,1
+management acha hai,1
+management is not excellent,0
+management excellent nahi hai,0
+management is not saaf,0
+management saaf nahi hai,0
+management is not very good,0
+management very good nahi hai,0
+management is ghatiya,0
+management ghatiya hai,0
+management is bohat bura,0
+management bohat bura hai,0
+management is bekaar,0
+management bekaar hai,0
+management is ganda,0
+management ganda hai,0
+management is rude,0
+management rude hai,0
+management is terrible,0
+management terrible hai,0
+management is not poor,1
+management poor nahi hai,1
+management is not bekaar,1
+management bekaar nahi hai,1
+management is not dirty,1
+management dirty nahi hai,1

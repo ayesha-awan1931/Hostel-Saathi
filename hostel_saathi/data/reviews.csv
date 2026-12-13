@@ -1,0 +1,645 @@
+hostel_id,aspect,label,text
+1,noise,1,yahan parhai ke liye khamoshi hai
+1,food,1,honestly food quality is excellent
+1,noise,1,yahan no noise at night.
+1,noise,0,honestly cannot study due to noise hai na
+1,management,1,yahan wifi and water never stop.
+1,noise,0,yahan cannot study due to noise.
+1,security,0,yahan guard is never there hai na
+2,noise,1,overall environment is peaceful !
+2,management,1,honestly staff is helpful !
+2,security,1,overall i feel safe here hai na
+2,management,0,bijli pani ka bohat masla hai !
+2,management,0,honestly owner is rude.
+3,noise,1,parhai ke liye khamoshi hai hai na
+3,security,1,security is strong.
+3,security,0,yahan security ka koi intezam nahi
+3,noise,1,honestly parhai ke liye khamoshi hai hai na
+3,cleanliness,0,yahan washroom bohat ganda hai hai na
+3,noise,1,no noise at night.
+3,security,1,overall security bohat achi hai
+3,management,0,honestly wifi and water always stop hai na
+4,management,1,bijli pani ka koi masla nahi
+4,cleanliness,1,very hygienic place !
+4,security,1,honestly yahan koi dar nahi lagta.
+4,management,1,staff is helpful
+5,management,1,yahan wifi and water never stop !
+5,management,1,overall bijli pani ka koi masla nahi !
+5,noise,1,parhai ke liye khamoshi hai !
+5,security,1,overall i feel safe here
+6,management,1,yahan malik har masla hal karta hai
+6,noise,1,mahol pur sukoon hai
+6,noise,1,raat ko sukoon hota hai hai na
+7,food,1,honestly khana mazay ka hota hai hai na
+7,security,1,yahan security is strong.
+7,food,1,honestly mess food is tasty.
+7,management,1,overall warden bohat achi hain !
+8,cleanliness,0,honestly rooms are dirty hai na
+8,management,1,owner is cooperative hai na
+8,management,1,owner is cooperative hai na
+8,management,1,honestly malik har masla hal karta hai.
+9,management,0,wifi and water always stop !
+9,cleanliness,0,safai bilkul nahi hoti !
+9,management,0,honestly malik advance wapas nahi karta
+9,management,0,honestly staff never helps !
+10,cleanliness,1,honestly cleaning is done daily hai na
+10,cleanliness,1,honestly washroom saaf milta hai.
+10,noise,1,yahan quiet for study.
+11,food,1,honestly meals are fresh !
+11,noise,0,overall raat ko bohat hungama hota hai
+11,food,1,food quality is excellent.
+12,cleanliness,0,honestly no cleaning for weeks hai na
+12,food,1,yahan khana bohat acha hai
+12,management,1,owner is cooperative !
+12,cleanliness,0,overall washroom bohat ganda hai !
+12,security,0,honestly security ka koi intezam nahi !
+12,security,0,saman chori ho jata hai.
+12,food,1,yahan food is very good.
+12,security,0,yahan saman chori ho jata hai hai na
+13,food,1,overall khana bohat acha hai
+13,security,1,i feel safe here hai na
+13,security,1,honestly i feel safe here hai na
+13,food,1,yahan meals are fresh !
+13,noise,1,yahan raat ko sukoon hota hai.
+14,noise,1,honestly quiet for study
+14,security,1,overall larkiyon ke liye mehfooz hai !
+14,security,0,security is weak.
+14,noise,1,overall raat ko sukoon hota hai
+14,management,0,overall wifi and water always stop hai na
+14,management,0,staff never helps hai na
+14,security,1,yahan larkiyon ke liye mehfooz hai !
+14,security,0,overall i feel unsafe here.
+15,management,0,overall owner is rude.
+15,noise,1,overall parhai ke liye khamoshi hai.
+15,food,1,overall mess food is tasty
+15,security,0,yahan i feel unsafe here !
+15,food,0,food quality is poor.
+15,food,1,overall mess food is tasty
+16,food,1,honestly nashta acha milta hai.
+16,security,1,yahan guard is always present.
+16,cleanliness,1,overall washrooms are neat !
+16,management,1,yahan wifi and water never stop.
+16,cleanliness,0,very unhygienic place hai na
+16,cleanliness,0,yahan kamray gandy hotay hain
+16,cleanliness,1,washrooms are neat.
+16,cleanliness,1,honestly kamray saaf hotay hain hai na
+17,cleanliness,1,yahan rooms are clean !
+17,cleanliness,1,washroom saaf milta hai !
+17,security,0,yahan guard is never there !
+17,security,0,honestly yeh jagah mehfooz nahi.
+18,management,1,yahan bijli pani ka koi masla nahi.
+18,security,1,overall security is strong.
+18,noise,1,yahan quiet for study !
+18,security,0,honestly yeh jagah mehfooz nahi
+18,security,1,security bohat achi hai hai na
+18,security,0,saman chori ho jata hai hai na
+19,noise,1,overall no noise at night !
+19,management,1,overall bijli pani ka koi masla nahi !
+19,cleanliness,1,safai bohat achi hai !
+20,security,1,guard is always present !
+20,security,1,security bohat achi hai hai na
+20,management,0,honestly warden ka rawaiya bura hai
+21,management,1,yahan bijli pani ka koi masla nahi.
+21,management,1,yahan owner is cooperative hai na
+21,noise,1,honestly no noise at night !
+21,security,1,honestly i feel safe here hai na
+21,cleanliness,1,overall cleaning is done daily.
+21,management,1,warden bohat achi hain hai na
+21,noise,0,very loud at night
+21,cleanliness,0,yahan safai bilkul nahi hoti
+22,noise,0,overall cannot study due to noise hai na
+22,noise,0,shor ki wajah se parhai nahi hoti hai na
+22,food,0,khana bohat kharab hai hai na
+22,food,0,khana bilkul acha nahi hai na
+23,noise,1,mahol pur sukoon hai.
+23,noise,0,honestly bohat shor hota hai
+23,management,0,yahan malik advance wapas nahi karta !
+23,cleanliness,1,washrooms are neat
+23,management,0,bijli pani ka bohat masla hai.
+24,cleanliness,1,honestly rooms are clean !
+24,noise,1,yahan no noise at night hai na
+24,security,0,saman chori ho jata hai
+24,noise,0,overall too much noise.
+24,food,0,overall meals are stale
+24,food,0,food quality is poor !
+24,management,0,staff never helps !
+24,management,0,wifi and water always stop !
+25,food,1,overall mess food is tasty !
+25,noise,0,yahan raat ko bohat hungama hota hai hai na
+25,security,0,i feel unsafe here hai na
+25,security,0,overall security ka koi intezam nahi hai na
+25,food,0,honestly khana bohat kharab hai
+26,food,1,yahan khana mazay ka hota hai !
+26,security,0,guard is never there
+26,noise,0,cannot study due to noise.
+26,noise,1,overall no noise at night hai na
+26,noise,1,raat ko sukoon hota hai hai na
+26,cleanliness,1,yahan washrooms are neat !
+26,management,1,yahan wifi and water never stop
+27,noise,1,quiet for study.
+27,cleanliness,0,very unhygienic place hai na
+27,cleanliness,0,very unhygienic place.
+27,security,1,honestly larkiyon ke liye mehfooz hai
+28,cleanliness,1,yahan safai bohat achi hai hai na
+28,security,1,yahan security bohat achi hai
+28,cleanliness,1,washroom saaf milta hai !
+28,cleanliness,1,hostel saaf suthra hai.
+28,food,1,yahan khana ghar jaisa hai
+28,food,1,khana mazay ka hota hai.
+28,management,1,yahan malik har masla hal karta hai hai na
+29,management,1,wifi and water never stop.
+29,cleanliness,1,safai bohat achi hai.
+29,food,0,food is very bad
+29,food,1,overall nashta acha milta hai
+29,security,1,honestly guard is always present.
+29,security,1,overall yahan koi dar nahi lagta.
+29,noise,1,yahan mahol pur sukoon hai
+30,security,1,honestly security bohat achi hai
+30,security,1,honestly yahan koi dar nahi lagta !
+30,security,1,honestly yahan koi dar nahi lagta hai na
+30,cleanliness,1,yahan washrooms are neat !
+31,cleanliness,1,yahan safai bohat achi hai.
+31,noise,1,overall quiet for study
+31,security,1,overall security bohat achi hai !
+32,security,1,security is strong.
+32,noise,1,yahan environment is peaceful.
+32,management,1,honestly wifi and water never stop hai na
+32,noise,0,honestly shor ki wajah se parhai nahi hoti.
+32,noise,1,overall quiet for study hai na
+32,management,1,overall staff is helpful !
+32,management,1,yahan wifi and water never stop !
+33,management,1,yahan malik har masla hal karta hai hai na
+33,management,1,malik har masla hal karta hai.
+33,cleanliness,1,cleaning is done daily !
+33,noise,0,overall shor ki wajah se parhai nahi hoti !
+33,food,0,khana kha kar bimar ho gaye
+33,management,1,overall staff is helpful
+34,cleanliness,0,kamray gandy hotay hain
+34,cleanliness,1,washroom saaf milta hai hai na
+34,noise,0,honestly raat ko bohat hungama hota hai
+34,security,1,overall security bohat achi hai.
+35,management,0,overall owner is rude.
+35,security,0,honestly guard is never there.
+35,cleanliness,1,honestly hostel saaf suthra hai
+35,cleanliness,1,honestly safai bohat achi hai.
+35,management,0,honestly malik advance wapas nahi karta hai na
+35,cleanliness,1,overall hostel saaf suthra hai
+35,noise,1,overall parhai ke liye khamoshi hai.
+36,management,1,overall staff is helpful
+36,noise,0,honestly bohat shor hota hai.
+36,food,0,honestly khana bilkul acha nahi !
+36,food,1,food is very good
+36,cleanliness,1,overall hostel saaf suthra hai
+37,noise,1,honestly environment is peaceful
+37,food,0,yahan khana bilkul acha nahi !
+37,noise,1,honestly quiet for study !
+37,management,1,malik har masla hal karta hai !
+37,management,0,wifi and water always stop hai na
+37,cleanliness,0,overall safai bilkul nahi hoti
+37,noise,0,yahan raat ko bohat hungama hota hai !
+37,cleanliness,0,yahan very unhygienic place !
+38,food,0,yahan mess food is tasteless
+38,cleanliness,0,kamray gandy hotay hain !
+38,security,0,i feel unsafe here !
+38,food,0,overall food is very bad !
+39,food,1,yahan meals are fresh
+39,noise,1,honestly environment is peaceful !
+39,management,1,honestly malik har masla hal karta hai !
+39,food,0,honestly meals are stale !
+40,security,0,saman chori ho jata hai hai na
+40,food,1,meals are fresh hai na
+40,food,1,yahan meals are fresh.
+41,food,0,nashta late aur thanda milta hai !
+41,security,0,yahan yeh jagah mehfooz nahi !
+41,noise,1,honestly raat ko sukoon hota hai
+41,security,1,yahan koi dar nahi lagta.
+41,cleanliness,1,honestly cleaning is done daily !
+41,security,1,honestly yahan koi dar nahi lagta !
+42,security,1,yahan security bohat achi hai hai na
+42,food,1,overall mess food is tasty hai na
+42,noise,1,overall environment is peaceful !
+42,management,1,yahan staff is helpful.
+42,security,1,overall i feel safe here.
+43,noise,0,yahan too much noise hai na
+43,management,1,warden bohat achi hain.
+43,management,1,warden bohat achi hain.
+43,food,1,khana bohat acha hai !
+43,cleanliness,1,yahan safai bohat achi hai !
+43,noise,1,yahan mahol pur sukoon hai.
+43,food,1,yahan mess food is tasty.
+44,noise,1,yahan environment is peaceful.
+44,cleanliness,0,kamray gandy hotay hain.
+44,management,0,malik advance wapas nahi karta
+44,security,0,honestly yeh jagah mehfooz nahi.
+44,security,0,honestly security is weak hai na
+44,cleanliness,0,rooms are dirty hai na
+45,security,0,honestly security ka koi intezam nahi hai na
+45,management,1,yahan staff is helpful hai na
+45,noise,1,yahan no noise at night
+45,management,1,yahan owner is cooperative
+45,management,1,yahan owner is cooperative
+45,management,0,owner is rude
+45,food,0,yahan khana kha kar bimar ho gaye hai na
+46,noise,0,overall cannot study due to noise !
+46,management,1,honestly bijli pani ka koi masla nahi !
+46,security,0,saman chori ho jata hai.
+46,noise,0,yahan raat ko bohat hungama hota hai !
+46,management,1,overall bijli pani ka koi masla nahi.
+46,food,0,overall food is very bad
+47,food,1,yahan mess food is tasty !
+47,cleanliness,1,overall washrooms are neat.
+47,noise,1,honestly environment is peaceful
+47,noise,1,honestly environment is peaceful.
+47,cleanliness,1,yahan cleaning is done daily !
+48,security,1,yahan i feel safe here hai na
+48,management,0,bijli pani ka bohat masla hai !
+48,noise,0,yahan very loud at night.
+49,noise,0,very loud at night.
+49,security,1,honestly security is strong !
+49,cleanliness,1,washroom saaf milta hai hai na
+50,management,1,yahan owner is cooperative
+50,management,1,honestly staff is helpful.
+50,cleanliness,1,overall washrooms are neat
+50,cleanliness,0,overall safai bilkul nahi hoti hai na
+51,noise,1,yahan raat ko sukoon hota hai
+51,security,1,honestly i feel safe here.
+51,management,1,honestly owner is cooperative !
+52,food,1,honestly khana mazay ka hota hai hai na
+52,noise,1,yahan no noise at night !
+52,food,0,overall food is very bad hai na
+52,management,0,yahan malik advance wapas nahi karta
+52,security,1,honestly security bohat achi hai
+52,security,1,honestly guard is always present.
+52,management,0,staff never helps.
+53,noise,1,overall no noise at night
+53,noise,1,overall quiet for study
+53,food,1,overall meals are fresh !
+53,noise,1,yahan raat ko sukoon hota hai !
+53,management,1,honestly staff is helpful !
+53,management,1,overall bijli pani ka koi masla nahi !
+53,food,1,overall mess food is tasty.
+53,cleanliness,0,washroom bohat ganda hai.
+54,cleanliness,1,rooms are clean hai na
+54,food,1,yahan food is very good.
+54,food,1,yahan nashta acha milta hai hai na
+54,cleanliness,1,yahan washroom saaf milta hai.
+54,food,0,yahan meals are stale.
+54,noise,1,overall environment is peaceful hai na
+55,management,1,honestly wifi and water never stop hai na
+55,food,1,honestly meals are fresh !
+55,management,1,yahan warden bohat achi hain !
+55,noise,1,mahol pur sukoon hai !
+56,noise,1,overall no noise at night
+56,food,1,overall nashta acha milta hai !
+56,noise,0,honestly too much noise !
+56,noise,1,honestly raat ko sukoon hota hai.
+56,management,0,yahan staff never helps.
+56,management,1,overall owner is cooperative.
+56,security,1,overall guard is always present.
+56,cleanliness,0,hostel mein gandagi hai.
+57,security,1,overall security bohat achi hai.
+57,management,1,honestly owner is cooperative hai na
+57,security,1,yahan i feel safe here hai na
+57,security,0,yahan i feel unsafe here
+57,food,1,food is very good !
+57,security,1,overall security is strong hai na
+57,management,0,overall bijli pani ka bohat masla hai.
+57,security,0,honestly yeh jagah mehfooz nahi
+58,security,0,honestly security ka koi intezam nahi !
+58,noise,1,honestly quiet for study.
+58,security,1,overall i feel safe here
+59,security,1,yahan security bohat achi hai
+59,management,1,overall malik har masla hal karta hai
+59,cleanliness,1,hostel saaf suthra hai
+59,security,1,yahan koi dar nahi lagta hai na
+59,security,0,honestly security ka koi intezam nahi
+59,noise,1,yahan raat ko sukoon hota hai
+59,cleanliness,1,yahan cleaning is done daily.
+60,security,1,yahan yahan koi dar nahi lagta.
+60,food,1,khana bohat acha hai.
+60,cleanliness,1,honestly safai bohat achi hai.
+60,security,1,honestly yahan koi dar nahi lagta
+60,food,1,yahan khana ghar jaisa hai.
+60,cleanliness,1,washroom saaf milta hai
+61,noise,1,yahan environment is peaceful.
+61,management,1,yahan wifi and water never stop
+61,security,0,yahan i feel unsafe here !
+61,noise,1,mahol pur sukoon hai !
+61,food,0,yahan khana kha kar bimar ho gaye
+62,management,0,bijli pani ka bohat masla hai
+62,cleanliness,1,overall rooms are clean hai na
+62,security,0,honestly security ka koi intezam nahi.
+62,cleanliness,0,very unhygienic place !
+62,management,1,overall bijli pani ka koi masla nahi hai na
+62,management,0,owner is rude hai na
+62,food,0,honestly nashta late aur thanda milta hai.
+63,cleanliness,0,yahan washrooms are filthy.
+63,cleanliness,1,yahan very hygienic place hai na
+63,cleanliness,1,honestly very hygienic place
+64,noise,0,very loud at night
+64,noise,1,environment is peaceful
+64,cleanliness,0,yahan very unhygienic place
+64,cleanliness,1,honestly hostel saaf suthra hai !
+64,cleanliness,0,overall very unhygienic place
+64,cleanliness,0,honestly no cleaning for weeks.
+65,food,0,overall meals are stale
+65,security,0,honestly guard is never there.
+65,management,1,overall malik har masla hal karta hai !
+65,cleanliness,1,honestly cleaning is done daily !
+65,security,0,yahan guard is never there
+65,noise,0,cannot study due to noise.
+66,food,0,honestly food is very bad
+66,food,0,honestly khana bilkul acha nahi
+66,food,0,khana kha kar bimar ho gaye
+66,food,0,yahan nashta late aur thanda milta hai hai na
+67,security,1,yahan guard is always present hai na
+67,security,0,overall security is weak
+67,security,1,honestly i feel safe here.
+67,management,1,owner is cooperative !
+67,noise,1,overall raat ko sukoon hota hai
+67,food,1,overall food quality is excellent hai na
+67,noise,1,overall parhai ke liye khamoshi hai
+67,security,0,overall i feel unsafe here hai na
+68,security,1,honestly security is strong !
+68,management,0,yahan bijli pani ka bohat masla hai
+68,cleanliness,1,cleaning is done daily !
+68,management,1,honestly wifi and water never stop !
+68,cleanliness,1,honestly washrooms are neat hai na
+68,food,1,yahan nashta acha milta hai.
+69,food,1,yahan khana bohat acha hai hai na
+69,management,0,bijli pani ka bohat masla hai hai na
+69,food,0,honestly food is very bad hai na
+69,cleanliness,0,honestly very unhygienic place !
+69,food,0,honestly khana kha kar bimar ho gaye
+69,noise,1,honestly raat ko sukoon hota hai hai na
+69,management,0,overall bijli pani ka bohat masla hai !
+70,security,1,overall guard is always present !
+70,security,0,overall saman chori ho jata hai.
+70,management,0,overall owner is rude hai na
+70,food,1,honestly meals are fresh.
+71,food,1,nashta acha milta hai.
+71,management,1,owner is cooperative hai na
+71,noise,1,quiet for study.
+71,noise,1,overall no noise at night.
+71,management,1,honestly bijli pani ka koi masla nahi
+71,management,0,overall warden ka rawaiya bura hai !
+71,security,0,overall yeh jagah mehfooz nahi !
+71,food,0,overall khana kha kar bimar ho gaye
+72,cleanliness,0,yahan rooms are dirty !
+72,food,1,honestly khana ghar jaisa hai
+72,food,1,meals are fresh hai na
+72,noise,1,honestly mahol pur sukoon hai.
+72,noise,0,shor ki wajah se parhai nahi hoti !
+72,security,1,overall yahan koi dar nahi lagta !
+72,management,1,yahan owner is cooperative.
+73,security,0,overall security is weak
+73,noise,0,yahan bohat shor hota hai.
+73,food,1,overall khana ghar jaisa hai
+73,management,1,overall malik har masla hal karta hai !
+73,security,0,overall guard is never there
+73,security,0,honestly i feel unsafe here hai na
+73,food,0,khana bohat kharab hai.
+74,security,1,overall security bohat achi hai.
+74,management,1,staff is helpful.
+74,food,0,overall khana bohat kharab hai hai na
+74,security,1,honestly larkiyon ke liye mehfooz hai.
+74,security,1,yahan yahan koi dar nahi lagta.
+74,management,0,yahan bijli pani ka bohat masla hai.
+74,management,0,overall wifi and water always stop hai na
+74,noise,1,yahan environment is peaceful !
+75,security,1,honestly security bohat achi hai hai na
+75,management,0,honestly warden ka rawaiya bura hai
+75,cleanliness,0,washrooms are filthy.
+75,management,0,honestly bijli pani ka bohat masla hai.
+75,management,0,staff never helps !
+75,management,0,yahan owner is rude !
+75,noise,1,yahan environment is peaceful !
+76,noise,0,overall cannot study due to noise !
+76,security,0,yeh jagah mehfooz nahi.
+76,security,0,yahan security ka koi intezam nahi
+76,security,0,honestly i feel unsafe here !
+77,cleanliness,0,overall washrooms are filthy hai na
+77,security,1,honestly security bohat achi hai
+77,management,1,honestly warden bohat achi hain.
+77,security,1,honestly yahan koi dar nahi lagta
+78,noise,1,yahan environment is peaceful hai na
+78,security,1,overall guard is always present
+78,food,0,yahan khana bohat kharab hai hai na
+78,security,1,yahan security is strong.
+78,cleanliness,1,yahan cleaning is done daily.
+79,noise,1,yahan environment is peaceful hai na
+79,management,0,yahan owner is rude !
+79,management,0,warden ka rawaiya bura hai
+79,noise,1,overall no noise at night.
+80,food,1,mess food is tasty hai na
+80,cleanliness,0,kamray gandy hotay hain hai na
+80,noise,1,honestly raat ko sukoon hota hai hai na
+80,noise,1,honestly environment is peaceful hai na
+81,noise,1,honestly no noise at night !
+81,security,1,honestly larkiyon ke liye mehfooz hai.
+81,cleanliness,1,overall cleaning is done daily hai na
+81,management,1,warden bohat achi hain hai na
+81,food,0,khana kha kar bimar ho gaye.
+81,noise,0,cannot study due to noise.
+81,noise,1,honestly raat ko sukoon hota hai.
+82,noise,0,honestly bohat shor hota hai hai na
+82,cleanliness,1,overall safai bohat achi hai hai na
+82,management,1,owner is cooperative !
+82,food,1,overall mess food is tasty.
+82,security,0,yahan security ka koi intezam nahi !
+83,food,0,meals are stale
+83,security,1,honestly guard is always present
+83,cleanliness,1,yahan very hygienic place hai na
+83,food,1,overall food is very good !
+83,management,1,honestly malik har masla hal karta hai.
+83,security,0,overall yeh jagah mehfooz nahi !
+83,security,1,overall guard is always present hai na
+83,management,1,yahan malik har masla hal karta hai
+84,noise,1,quiet for study hai na
+84,management,1,yahan bijli pani ka koi masla nahi hai na
+84,cleanliness,1,washroom saaf milta hai hai na
+85,security,0,yahan security is weak !
+85,food,1,food quality is excellent
+85,security,1,security bohat achi hai hai na
+85,security,0,overall i feel unsafe here !
+85,management,1,honestly malik har masla hal karta hai !
+85,food,0,honestly khana bilkul acha nahi hai na
+86,noise,1,overall parhai ke liye khamoshi hai !
+86,security,0,i feel unsafe here.
+86,security,1,overall security is strong
+86,cleanliness,1,overall safai bohat achi hai !
+86,security,1,security bohat achi hai
+86,cleanliness,0,yahan very unhygienic place
+86,noise,1,overall environment is peaceful.
+86,security,1,larkiyon ke liye mehfooz hai hai na
+87,security,1,honestly yahan koi dar nahi lagta hai na
+87,management,0,yahan owner is rude
+87,cleanliness,0,overall no cleaning for weeks
+87,cleanliness,0,yahan no cleaning for weeks
+87,management,0,overall staff never helps hai na
+87,security,1,yahan larkiyon ke liye mehfooz hai !
+87,food,0,yahan khana bohat kharab hai !
+88,security,0,honestly security ka koi intezam nahi
+88,noise,0,overall too much noise.
+88,security,0,yahan guard is never there hai na
+88,noise,0,yahan bohat shor hota hai hai na
+88,noise,0,shor ki wajah se parhai nahi hoti !
+89,noise,0,yahan bohat shor hota hai !
+89,food,1,food quality is excellent hai na
+89,noise,0,honestly bohat shor hota hai
+89,food,0,yahan khana kha kar bimar ho gaye
+89,food,1,khana mazay ka hota hai hai na
+89,cleanliness,1,yahan safai bohat achi hai.
+89,noise,1,environment is peaceful
+89,food,0,yahan mess food is tasteless.
+90,noise,0,yahan too much noise
+90,security,1,honestly security is strong hai na
+90,noise,0,overall shor ki wajah se parhai nahi hoti hai na
+90,security,0,yahan security is weak
+90,management,0,malik advance wapas nahi karta.
+90,noise,1,yahan raat ko sukoon hota hai hai na
+91,security,0,yeh jagah mehfooz nahi.
+91,management,0,overall malik advance wapas nahi karta hai na
+91,food,0,overall khana bilkul acha nahi
+91,noise,1,no noise at night.
+91,management,1,overall warden bohat achi hain hai na
+91,management,1,bijli pani ka koi masla nahi
+91,security,1,overall security bohat achi hai.
+92,noise,0,overall cannot study due to noise !
+92,noise,1,overall mahol pur sukoon hai hai na
+92,management,1,overall wifi and water never stop.
+92,security,1,overall security is strong
+92,food,1,khana mazay ka hota hai hai na
+92,management,1,overall warden bohat achi hain.
+92,food,0,mess food is tasteless hai na
+93,food,1,khana bohat acha hai.
+93,management,1,yahan warden bohat achi hain !
+93,food,1,mess food is tasty !
+93,management,1,honestly malik har masla hal karta hai hai na
+93,food,1,yahan food is very good hai na
+93,noise,1,yahan raat ko sukoon hota hai
+93,noise,1,yahan mahol pur sukoon hai
+93,security,1,honestly security bohat achi hai hai na
+94,food,1,nashta acha milta hai !
+94,security,1,honestly yahan koi dar nahi lagta.
+94,security,1,security is strong
+94,security,1,honestly security bohat achi hai !
+94,management,1,overall owner is cooperative hai na
+94,management,1,honestly wifi and water never stop !
+95,noise,0,too much noise hai na
+95,management,1,honestly malik har masla hal karta hai !
+95,noise,1,overall mahol pur sukoon hai
+96,security,1,yahan larkiyon ke liye mehfooz hai
+96,security,1,yahan i feel safe here hai na
+96,noise,1,overall no noise at night.
+97,management,1,yahan malik har masla hal karta hai.
+97,cleanliness,1,overall washrooms are neat !
+97,noise,1,yahan mahol pur sukoon hai.
+97,food,1,honestly food quality is excellent
+97,security,1,honestly guard is always present.
+97,food,1,khana ghar jaisa hai
+97,management,0,overall wifi and water always stop hai na
+98,noise,0,shor ki wajah se parhai nahi hoti hai na
+98,security,0,yahan i feel unsafe here !
+98,cleanliness,0,yahan washroom bohat ganda hai !
+99,cleanliness,0,kamray gandy hotay hain hai na
+99,security,1,overall larkiyon ke liye mehfooz hai hai na
+99,noise,1,mahol pur sukoon hai hai na
+99,cleanliness,1,overall safai bohat achi hai hai na
+99,noise,1,honestly environment is peaceful.
+99,cleanliness,1,yahan washroom saaf milta hai !
+99,food,1,yahan food is very good.
+100,food,1,food quality is excellent hai na
+100,food,1,khana mazay ka hota hai !
+100,food,1,meals are fresh
+101,security,0,honestly i feel unsafe here !
+101,cleanliness,1,yahan kamray saaf hotay hain !
+101,noise,0,honestly cannot study due to noise
+101,management,0,honestly staff never helps
+102,cleanliness,0,overall rooms are dirty.
+102,food,0,khana bilkul acha nahi
+102,food,0,yahan khana kha kar bimar ho gaye !
+102,food,0,overall nashta late aur thanda milta hai !
+102,noise,0,yahan bohat shor hota hai.
+103,security,0,yahan security is weak.
+103,security,1,overall i feel safe here hai na
+103,cleanliness,1,hostel saaf suthra hai hai na
+103,cleanliness,1,yahan very hygienic place
+103,food,1,overall mess food is tasty.
+104,security,1,yahan koi dar nahi lagta hai na
+104,noise,1,yahan environment is peaceful !
+104,noise,0,overall very loud at night
+105,cleanliness,1,cleaning is done daily.
+105,management,1,honestly warden bohat achi hain.
+105,security,1,overall security is strong
+106,cleanliness,0,yahan rooms are dirty.
+106,management,1,yahan owner is cooperative.
+106,food,1,honestly food is very good hai na
+106,noise,0,bohat shor hota hai hai na
+106,management,0,owner is rude !
+106,food,1,nashta acha milta hai
+106,noise,0,yahan too much noise hai na
+106,security,0,overall i feel unsafe here hai na
+107,food,0,yahan nashta late aur thanda milta hai !
+107,food,1,honestly meals are fresh hai na
+107,cleanliness,1,very hygienic place
+107,food,1,overall khana mazay ka hota hai
+107,management,1,yahan malik har masla hal karta hai.
+108,cleanliness,0,no cleaning for weeks !
+108,security,0,overall guard is never there
+108,noise,0,overall too much noise hai na
+108,cleanliness,0,overall washroom bohat ganda hai !
+109,noise,1,mahol pur sukoon hai
+109,food,1,yahan nashta acha milta hai
+109,security,1,overall yahan koi dar nahi lagta !
+109,food,1,yahan mess food is tasty !
+109,food,1,yahan food is very good hai na
+109,cleanliness,1,honestly rooms are clean.
+109,security,1,honestly i feel safe here hai na
+109,security,1,overall security bohat achi hai.
+110,cleanliness,0,yahan rooms are dirty
+110,noise,1,yahan environment is peaceful hai na
+110,cleanliness,1,overall washrooms are neat.
+110,security,0,overall saman chori ho jata hai hai na
+110,security,1,honestly security bohat achi hai !
+111,management,0,yahan warden ka rawaiya bura hai
+111,management,0,yahan staff never helps hai na
+111,noise,1,honestly mahol pur sukoon hai
+111,food,1,overall mess food is tasty
+112,food,1,nashta acha milta hai.
+112,management,1,yahan staff is helpful
+112,management,0,yahan wifi and water always stop
+113,noise,1,overall no noise at night !
+113,security,1,yahan security bohat achi hai.
+113,noise,1,raat ko sukoon hota hai !
+113,security,1,yahan security is strong
+114,management,0,malik advance wapas nahi karta.
+114,food,0,yahan food is very bad.
+114,security,0,overall i feel unsafe here.
+115,management,0,yahan bijli pani ka bohat masla hai hai na
+115,noise,1,honestly environment is peaceful.
+115,cleanliness,1,honestly very hygienic place
+116,management,1,yahan owner is cooperative !
+116,cleanliness,0,honestly rooms are dirty hai na
+116,noise,0,yahan shor ki wajah se parhai nahi hoti.
+116,noise,0,honestly too much noise
+116,food,0,yahan food is very bad
+116,management,0,staff never helps hai na
+116,noise,0,honestly shor ki wajah se parhai nahi hoti.
+117,noise,1,honestly environment is peaceful.
+117,cleanliness,1,rooms are clean.
+117,cleanliness,1,overall washrooms are neat !
+117,management,1,overall bijli pani ka koi masla nahi
+117,cleanliness,0,washrooms are filthy
+117,food,1,overall khana ghar jaisa hai hai na
+117,security,1,honestly yahan koi dar nahi lagta.
+117,cleanliness,1,cleaning is done daily hai na
+118,cleanliness,1,overall kamray saaf hotay hain !
+118,management,0,staff never helps !
+118,management,1,yahan warden bohat achi hain !
+119,cleanliness,1,overall cleaning is done daily.
+119,security,1,yahan guard is always present
+119,management,1,honestly bijli pani ka koi masla nahi
+120,security,1,overall guard is always present hai na
+120,noise,0,cannot study due to noise.
+120,food,0,overall food quality is poor !
